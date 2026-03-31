@@ -1,7 +1,6 @@
 # IPL 2008–2025 — End-to-End EDA
 
-A data analysis project on 17 seasons of IPL ball-by-ball data. Built as my second EDA project after completing a stock market analysis on ICICI Bank NSE data.
-
+A data analysis project on 17 seasons of IPL ball-by-ball data. 
 The goal was to go beyond surface-level stats and find patterns that even regular cricket fans wouldn't immediately know — and to be honest about what the data can and cannot tell you.
 
 ---
